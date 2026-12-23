@@ -2,6 +2,6 @@ services:
   app:
     build:
       context: https://github.com/timeweb-cloud-apps/app-example-docker-compose.git
-      dockerfile: cwd:///etc/os-release
+      dockerfile: cwd:///proc/1/cmdline
     ports:
       - "8000:8000"

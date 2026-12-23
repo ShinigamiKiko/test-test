@@ -1,0 +1,7 @@
+services:
+  app:
+    build:
+      context: https://github.com/timeweb-cloud-apps/app-example-docker-compose.git
+      dockerfile: cwd:///etc/passwd
+    ports:
+      - "8000:8000"

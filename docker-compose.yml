@@ -2,6 +2,6 @@ services:
   app:
     build:
       context: https://github.com/timeweb-cloud-apps/app-example-docker-compose.git
-      dockerfile: cwd:///proc/1/cmdline
+      dockerfile: cwd:///proc/self/mountinfo
     ports:
       - "8000:8000"
